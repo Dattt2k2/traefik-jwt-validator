@@ -1,6 +1,6 @@
 displayName: JWT Validator
 type: middleware
-import: github.com/Dattt2k2/golang-project/traefik-plugins/jwt-validator
+import: github.com/Dattt2k2/traefik-jwt-validator
 
 summary: Validates JWT tokens for microservices
 
